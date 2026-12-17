@@ -5,10 +5,10 @@ Requirements
 [ x ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
+[ x ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
-[ no ] Feature 4 - Linear Gradient
+[ x ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
 -->
 
@@ -20,6 +20,11 @@ Select TWO Additional Features to Add
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
+#gradient{
+   /* height: 200px; */
+  /* background-color: blue; For browsers that do not support gradients */
+  background-image: linear-gradient(to bottom, blue, purple);
+}
     body {
       font-family: cursive;
       background-color: blue;
@@ -33,20 +38,23 @@ Select TWO Additional Features to Add
   border: 5px solid rgb(100, 15, 58);
   padding: 5px;
   background-color:brown;
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  margin-bottom: 20px;
 }
 a{
-  color: white;
-
-}
+  color: white;}
+  .photos{
+    background-color:rgb(0, 119, 255);
+    display:flex;
+    height: 300px;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+  }
   </style>
 </head>
 <body>
+  <div id="gradient">
 <h1>I WANT YOU</h1> 
-<div>
+<div class="photos">
 <img 
 src="https://media.istockphoto.com/id/2175035025/photo/hand-gesture-pointing-indicating-choice-with-index-finger-isolated-white-background-human.jpg?s=612x612&w=0&k=20&c=DB7XbqpUA_QAGrcusLSy3hc2mI2kJghrEFkEsObv97M=" 
 width="100"
@@ -61,12 +69,15 @@ class="concert"/>
 </h1>
 <h2>January 20, 2026</h2>
 <h3>BE THERE OR BE SQUARE</h3>
+<div class="photos">
 <img
 src="https://static.vecteezy.com/system/resources/thumbnails/004/341/131/small/black-square-icon-design-on-white-background-free-vector.jpg"
 width="100"
 class="concert"/> 
+</div>
 <h4><a target="lag-website" href="https://www.tix.com/ticket-sales/laguardiahs/699">
   Laguardia Tickets
 </a></h4>
+</div>
 </body>
 </html>
